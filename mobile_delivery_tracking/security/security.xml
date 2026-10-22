@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_groups_privilege_delivery_tracking" model="res.groups.privilege">
+        <field name="name">Delivery Tracking</field>
+        <field name="category_id" ref="base.module_category_supply_chain"/>
+    </record>
+
+    <record id="group_driver" model="res.groups">
+        <field name="name">Driver</field>
+        <field name="privilege_id" ref="res_groups_privilege_delivery_tracking"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        <field name="comment">Drives trips with the MobileDoo app: the phone sends its position while a trip runs.</field>
+    </record>
+
+    <record id="group_dispatcher" model="res.groups">
+        <field name="name">Dispatcher</field>
+        <field name="privilege_id" ref="res_groups_privilege_delivery_tracking"/>
+        <field name="implied_ids" eval="[(4, ref('group_driver'))]"/>
+        <field name="user_ids" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        <field name="comment">Plans the trips of every driver and follows them on the live map.</field>
+    </record>
+
+</odoo>

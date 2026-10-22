@@ -1,0 +1,12 @@
+id,name,model_id,group_id/id,operation,domain
+access_trip_driver,mobile.trip driver,mobile.trip,group_driver,ru,"[('driver_id', '=', user.id)]"
+access_trip_dispatcher,mobile.trip dispatcher,mobile.trip,group_dispatcher,crud,
+access_stop_driver,mobile.trip.stop driver,mobile.trip.stop,group_driver,ru,"[('trip_id.driver_id', '=', user.id)]"
+access_stop_dispatcher,mobile.trip.stop dispatcher,mobile.trip.stop,group_dispatcher,crud,
+access_point_driver,mobile.trip.point driver,mobile.trip.point,group_driver,r,"[('trip_id.driver_id', '=', user.id)]"
+access_point_dispatcher,mobile.trip.point dispatcher,mobile.trip.point,group_dispatcher,rd,
+access_share_driver,mobile.trip.share driver,mobile.trip.share,group_driver,r,"[('user_id', '=', user.id)]"
+access_share_dispatcher,mobile.trip.share dispatcher,mobile.trip.share,group_dispatcher,rd,
+access_proof_driver,mobile.trip.stop.proof driver,mobile.trip.stop.proof,group_driver,r,"[('trip_id.driver_id', '=', user.id)]"
+access_proof_dispatcher,mobile.trip.stop.proof dispatcher,mobile.trip.stop.proof,group_dispatcher,rd,
+access_trip_company,Trips: allowed companies,mobile.trip,,crud,"[('company_id', 'in', company_ids)]"
