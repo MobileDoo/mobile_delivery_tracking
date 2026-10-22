@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="cron_thin_tracks" model="ir.cron">
+        <field name="name">Mobile: thin out old trip tracks</field>
+        <field name="model_id" ref="model_mobile_trip_point"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_thin_tracks()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="numbercall">-1</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="cron_close_shares" model="ir.cron">
+        <field name="name">Mobile: close old location sharing sessions</field>
+        <field name="model_id" ref="model_mobile_trip_share"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_close_stale()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">hours</field>
+        <field name="numbercall">-1</field>
+        <field name="active" eval="True"/>
+    </record>
+    <record id="cron_purge_proofs" model="ir.cron">
+        <field name="name">Mobile: delete expired delivery proofs</field>
+        <field name="model_id" ref="model_mobile_trip_stop_proof"/>
+        <field name="state">code</field>
+        <field name="code">model._cron_purge()</field>
+        <field name="interval_number">1</field>
+        <field name="interval_type">days</field>
+        <field name="numbercall">-1</field>
+        <field name="active" eval="True"/>
+    </record>
+</odoo>

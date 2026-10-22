@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="module_category_delivery_tracking" model="ir.module.category">
+        <field name="name">Delivery Tracking</field>
+        <field name="sequence">60</field>
+    </record>
+
+    <record id="group_driver" model="res.groups">
+        <field name="name">Driver</field>
+        <field name="category_id" ref="module_category_delivery_tracking"/>
+        <field name="implied_ids" eval="[(4, ref('base.group_user'))]"/>
+        <field name="comment">Drives trips with the MobileDoo app: the phone sends its position while a trip runs.</field>
+    </record>
+
+    <record id="group_dispatcher" model="res.groups">
+        <field name="name">Dispatcher</field>
+        <field name="category_id" ref="module_category_delivery_tracking"/>
+        <field name="implied_ids" eval="[(4, ref('group_driver'))]"/>
+        <field name="users" eval="[(4, ref('base.user_root')), (4, ref('base.user_admin'))]"/>
+        <field name="comment">Plans the trips of every driver and follows them on the live map.</field>
+    </record>
+
+    <record id="rule_trip_driver" model="ir.rule">
+        <field name="name">Trips: own trips</field>
+        <field name="model_id" ref="model_mobile_trip"/>
+        <field name="domain_force">[('driver_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_driver'))]"/>
+    </record>
+    <record id="rule_trip_dispatcher" model="ir.rule">
+        <field name="name">Trips: all trips</field>
+        <field name="model_id" ref="model_mobile_trip"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_dispatcher'))]"/>
+    </record>
+    <record id="rule_trip_company" model="ir.rule">
+        <field name="name">Trips: allowed companies</field>
+        <field name="model_id" ref="model_mobile_trip"/>
+        <field name="global" eval="True"/>
+        <field name="domain_force">[('company_id', 'in', company_ids)]</field>
+    </record>
+    <record id="rule_stop_driver" model="ir.rule">
+        <field name="name">Trip stops: own trips</field>
+        <field name="model_id" ref="model_mobile_trip_stop"/>
+        <field name="domain_force">[('trip_id.driver_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_driver'))]"/>
+    </record>
+    <record id="rule_stop_dispatcher" model="ir.rule">
+        <field name="name">Trip stops: all trips</field>
+        <field name="model_id" ref="model_mobile_trip_stop"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_dispatcher'))]"/>
+    </record>
+    <record id="rule_point_driver" model="ir.rule">
+        <field name="name">Trip points: own trips</field>
+        <field name="model_id" ref="model_mobile_trip_point"/>
+        <field name="domain_force">[('trip_id.driver_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_driver'))]"/>
+    </record>
+    <record id="rule_point_dispatcher" model="ir.rule">
+        <field name="name">Trip points: all trips</field>
+        <field name="model_id" ref="model_mobile_trip_point"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_dispatcher'))]"/>
+    </record>
+    <record id="rule_share_driver" model="ir.rule">
+        <field name="name">Location sharing: own sessions</field>
+        <field name="model_id" ref="model_mobile_trip_share"/>
+        <field name="domain_force">[('user_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_driver'))]"/>
+    </record>
+    <record id="rule_share_dispatcher" model="ir.rule">
+        <field name="name">Location sharing: all sessions</field>
+        <field name="model_id" ref="model_mobile_trip_share"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_dispatcher'))]"/>
+    </record>
+    <record id="rule_proof_driver" model="ir.rule">
+        <field name="name">Proofs of delivery: own trips</field>
+        <field name="model_id" ref="model_mobile_trip_stop_proof"/>
+        <field name="domain_force">[('trip_id.driver_id', '=', user.id)]</field>
+        <field name="groups" eval="[(4, ref('group_driver'))]"/>
+    </record>
+    <record id="rule_proof_dispatcher" model="ir.rule">
+        <field name="name">Proofs of delivery: all trips</field>
+        <field name="model_id" ref="model_mobile_trip_stop_proof"/>
+        <field name="domain_force">[(1, '=', 1)]</field>
+        <field name="groups" eval="[(4, ref('group_dispatcher'))]"/>
+    </record>
+</odoo>
+
+
