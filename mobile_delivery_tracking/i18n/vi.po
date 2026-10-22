@@ -1,0 +1,1270 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* mobile_delivery_tracking
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260926\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-10-15 17:33+0000\n"
+"PO-Revision-Date: 2026-10-15 17:33+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "<span class=\"o_stat_text\">Map</span>"
+msgstr "<span class=\"o_stat_text\">Bản đồ</span>"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip.py:0
+msgid "A finished trip cannot be cancelled."
+msgstr "Không thể huỷ chuyến đã kết thúc."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__proof_rule__photo
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_company__mobile_proof_requirement__photo
+msgid "A photo"
+msgstr "Một ảnh"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__proof_rule__any
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_company__mobile_proof_requirement__any
+msgid "A photo or a video"
+msgstr "Một ảnh hoặc một video"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__proof_rule__video
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_company__mobile_proof_requirement__video
+msgid "A video"
+msgstr "Một video"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Accept the location sharing text first."
+msgstr "Hãy đồng ý văn bản chia sẻ vị trí trước."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__accuracy
+msgid "Accuracy"
+msgstr "Độ chính xác"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_needaction
+msgid "Action Needed"
+msgstr "Cần xử lý"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.actions.act_window,help:mobile_delivery_tracking.mobile_trip_action
+msgid "Add the places to deliver to. The driver starts the trip in the MobileDoo app; its position is sent\n               while the trip runs and shows on the live map."
+msgstr "Thêm các điểm cần giao. Tài xế bắt đầu chuyến trên app MobileDoo; vị trí được gửi về trong lúc chạy và hiện trên bản đồ trực tiếp."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Add the proof of delivery first: %s."
+msgstr "Hãy thêm bằng chứng giao hàng trước: %s."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__address
+msgid "Address"
+msgstr "Địa chỉ"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "After this, the track of a finished trip keeps about 300 points (enough to draw the road taken). Personal data: keep only what you need."
+msgstr "Sau thời gian này, vệt đường của chuyến đã xong chỉ giữ khoảng 300 điểm (đủ để vẽ lại đường đi). Đây là dữ liệu cá nhân: chỉ giữ những gì cần."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__replaced
+msgid "Another trip started sharing"
+msgstr "Chuyến khác bắt đầu chia sẻ"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__state__arrived
+msgid "Arrived"
+msgstr "Đã đến"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__arrived_at
+msgid "Arrived At"
+msgstr "Đến lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_attachment_count
+msgid "Attachment Count"
+msgstr "Số tệp đính kèm"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Back to planned"
+msgstr "Đưa về chưa chạy"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__profile__balanced
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_config_settings__mobile_tracking_profile__balanced
+msgid "Balanced"
+msgstr "Cân bằng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__profile__eco
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_config_settings__mobile_tracking_profile__eco
+msgid "Battery saver"
+msgstr "Tiết kiệm pin"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_eco_distance
+msgid "Battery saver: or every (metres)"
+msgstr "Tiết kiệm pin: hoặc mỗi (mét)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_eco_interval
+msgid "Battery saver: position every (seconds)"
+msgstr "Tiết kiệm pin: ghi vị trí mỗi (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_eco_upload_interval
+msgid "Battery saver: send every (seconds)"
+msgstr "Tiết kiệm pin: gửi mỗi (giây)"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Cancel"
+msgstr "Huỷ"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip__state__cancel
+msgid "Cancelled"
+msgstr "Đã huỷ"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_stop_proof__client_id
+msgid "Chosen by the phone: sending the same file again changes nothing."
+msgstr "Do điện thoại đặt: gửi lại cùng tệp thì không có gì thay đổi."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__client_id
+msgid "Client"
+msgstr "Mã từ điện thoại"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__admin
+msgid "Closed by an administrator"
+msgstr "Quản trị viên đóng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_res_company
+msgid "Companies"
+msgstr "Công ty"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__company_id
+msgid "Company"
+msgstr "Công ty"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__proof_rule__default
+msgid "Company setting"
+msgstr "Theo cài đặt của công ty"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_res_config_settings
+msgid "Config Settings"
+msgstr "Cấu hình"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__consent_version
+msgid "Consent Version"
+msgstr "Phiên bản đồng ý"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_consent_text
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Consent text"
+msgstr "Văn bản đồng ý"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__create_uid
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__create_uid
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__create_uid
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__create_uid
+msgid "Created by"
+msgstr "Người tạo"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__create_date
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__create_date
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__create_date
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__create_date
+msgid "Created on"
+msgstr "Ngày tạo"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__partner_id
+msgid "Customer"
+msgstr "Khách hàng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__date
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_search
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "Date"
+msgstr "Ngày"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_profile
+msgid "Default profile"
+msgstr "Hồ sơ mặc định"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__state__done
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_view_search
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_tree
+msgid "Delivered"
+msgstr "Đã giao"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__done_at
+msgid "Delivered at"
+msgstr "Giao lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.actions.act_window,name:mobile_delivery_tracking.mobile_trip_stop_no_proof_action
+#: model:ir.ui.menu,name:mobile_delivery_tracking.menu_no_proof
+msgid "Delivered without proof"
+msgstr "Đã giao nhưng thiếu bằng chứng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_trip_stop_proof
+msgid "Delivery Proof"
+msgstr "Bằng chứng giao hàng"
+
+#. module: mobile_delivery_tracking
+#: model:res.groups.privilege,name:mobile_delivery_tracking.res_groups_privilege_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Delivery Tracking"
+msgstr "Theo dõi giao hàng"
+
+#. module: mobile_delivery_tracking
+#: model:res.groups,name:mobile_delivery_tracking.group_dispatcher
+msgid "Dispatcher"
+msgstr "Điều phối viên"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_api__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_service__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_company__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__display_name
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_users__display_name
+msgid "Display Name"
+msgstr "Tên hiển thị"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__distance_km
+msgid "Distance (km)"
+msgstr "Quãng đường (km)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_min_distance
+msgid "Distance, at least (metres)"
+msgstr "Khoảng cách, tối thiểu (mét)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_max_distance
+msgid "Distance, at most (metres)"
+msgstr "Khoảng cách, tối đa (mét)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__driver_id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__user_id
+#: model:res.groups,name:mobile_delivery_tracking.group_driver
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "Driver"
+msgstr "Tài xế"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_profile_choice
+msgid "Drivers can choose the profile"
+msgstr "Tài xế được chọn hồ sơ"
+
+#. module: mobile_delivery_tracking
+#: model:res.groups,comment:mobile_delivery_tracking.group_driver
+msgid "Drives trips with the MobileDoo app: the phone sends its position while a trip runs."
+msgstr "Chạy chuyến bằng app MobileDoo: điện thoại gửi vị trí trong lúc chuyến đang chạy."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__duration
+msgid "Duration (s)"
+msgstr "Thời lượng (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__end_reason
+msgid "End Reason"
+msgstr "Lý do kết thúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__ended_at
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__ended_at
+msgid "Ended At"
+msgstr "Kết thúc lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__file
+msgid "File"
+msgstr "Tệp"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__file_name
+msgid "File Name"
+msgstr "Tên tệp"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Finish"
+msgstr "Kết thúc"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip.py:0
+msgid "Finish trip %s first: one trip at a time."
+msgstr "Hãy kết thúc chuyến %s trước: mỗi lần chỉ chạy một chuyến."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip__state__done
+msgid "Finished"
+msgstr "Đã xong"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_follower_ids
+msgid "Followers"
+msgstr "Người theo dõi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Người theo dõi (Đối tác)"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "For long shifts or a weak phone."
+msgstr "Cho ca dài hoặc điện thoại yếu."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__has_message
+msgid "Has Message"
+msgstr "Có tin nhắn"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "How the phone records while sharing. More often = a more precise track and more battery. GPS is off while the vehicle stands still."
+msgstr "Cách điện thoại ghi vị trí khi chia sẻ. Ghi thường xuyên hơn = vệt đường chính xác hơn nhưng tốn pin hơn. GPS tắt khi xe đứng yên."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_api__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_service__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_company__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_users__id
+msgid "ID"
+msgstr "ID"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Nếu chọn, tin nhắn mới cần bạn chú ý."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip__message_has_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Nếu chọn, một số tin nhắn bị lỗi gửi."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_is_follower
+msgid "Is Follower"
+msgstr "Là người theo dõi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_retention_days
+msgid "Keep full tracks (days)"
+msgstr "Giữ vệt đường đầy đủ (ngày)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_photo_retention_days
+msgid "Keep photos (days)"
+msgstr "Giữ ảnh (ngày)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_video_retention_days
+msgid "Keep videos (days)"
+msgstr "Giữ video (ngày)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__kind
+msgid "Kind"
+msgstr "Loại"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__last_latitude
+msgid "Last Latitude"
+msgstr "Vĩ độ cuối"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__last_longitude
+msgid "Last Longitude"
+msgstr "Kinh độ cuối"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__write_uid
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__write_uid
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__write_uid
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__write_uid
+msgid "Last Updated by"
+msgstr "Cập nhật lần cuối bởi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__write_date
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__write_date
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__write_date
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__write_date
+msgid "Last Updated on"
+msgstr "Cập nhật lần cuối lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__last_point_at
+msgid "Last position at"
+msgstr "Vị trí cuối lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__last_speed
+msgid "Last speed (km/h)"
+msgstr "Tốc độ cuối (km/h)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__latitude
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__latitude
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__latitude
+msgid "Latitude"
+msgstr "Vĩ độ"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip__vehicle
+msgid "Licence plate or name of the vehicle."
+msgstr "Biển số hoặc tên xe."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Limits"
+msgstr "Giới hạn"
+
+#. module: mobile_delivery_tracking
+#: model:ir.actions.act_url,name:mobile_delivery_tracking.mobile_trip_map_action
+#: model:ir.ui.menu,name:mobile_delivery_tracking.menu_live_map
+msgid "Live Map"
+msgstr "Bản đồ trực tiếp"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.tracking_map
+msgid "Live map"
+msgstr "Bản đồ trực tiếp"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__located
+msgid "Located"
+msgstr "Có vị trí"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_trip_share
+msgid "Location Sharing Session"
+msgstr "Phiên chia sẻ vị trí"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_users__mobile_tracking_consent_at
+msgid "Location consent given at"
+msgstr "Thời điểm đồng ý chia sẻ vị trí"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_users__mobile_tracking_consent_version
+msgid "Location consent version"
+msgstr "Phiên bản đồng ý chia sẻ vị trí"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__permission
+msgid "Location permission withdrawn"
+msgstr "Quyền vị trí bị thu hồi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__share_ids
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_policy
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Location sharing"
+msgstr "Chia sẻ vị trí"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Location sharing is switched off by your company."
+msgstr "Công ty đã tắt tính năng chia sẻ vị trí."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__longitude
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__longitude
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__longitude
+msgid "Longitude"
+msgstr "Kinh độ"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_has_error
+msgid "Message Delivery error"
+msgstr "Lỗi gửi tin nhắn"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_ids
+msgid "Messages"
+msgstr "Tin nhắn"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_point__accuracy
+msgid "Metres"
+msgstr "Mét"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__mimetype
+msgid "Mimetype"
+msgstr "Kiểu tệp"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_api
+msgid "Mobile API"
+msgstr "Mobile API"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_trip_service
+msgid "Mobile Trip Service"
+msgstr "Dịch vụ chuyến trên mobile"
+
+#. module: mobile_delivery_tracking
+#: model:ir.actions.server,name:mobile_delivery_tracking.cron_close_shares_ir_actions_server
+msgid "Mobile: close old location sharing sessions"
+msgstr "Mobile: đóng các phiên chia sẻ vị trí quá hạn"
+
+#. module: mobile_delivery_tracking
+#: model:ir.actions.server,name:mobile_delivery_tracking.cron_purge_proofs_ir_actions_server
+msgid "Mobile: delete expired delivery proofs"
+msgstr "Mobile: xoá bằng chứng giao hàng hết hạn"
+
+#. module: mobile_delivery_tracking
+#: model:ir.actions.server,name:mobile_delivery_tracking.cron_thin_tracks_ir_actions_server
+msgid "Mobile: thin out old trip tracks"
+msgstr "Mobile: rút gọn vệt đường của chuyến cũ"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_api.py:0
+msgid "My trips"
+msgstr "Chuyến của tôi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__name
+msgid "Name"
+msgstr "Tên"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip.py:0
+msgid "New"
+msgstr "Mới"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__state__failed
+msgid "Not delivered"
+msgstr "Không giao được"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__proof_rule__none
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_company__mobile_proof_requirement__none
+msgid "Not required"
+msgstr "Không bắt buộc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__note
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__note
+msgid "Note"
+msgstr "Ghi chú"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Notes"
+msgstr "Ghi chú"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Số hành động"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__message_has_error_counter
+msgid "Number of errors"
+msgstr "Số lỗi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Số tin nhắn cần xử lý"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Số tin nhắn bị lỗi gửi"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip__state__running
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "On the road"
+msgstr "Đang chạy"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "On the road, not sharing"
+msgstr "Đang chạy, chưa chia sẻ"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip.py:0
+msgid "Only a trip on the road can be finished."
+msgstr "Chỉ kết thúc được chuyến đang chạy."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__active_session
+msgid "Open"
+msgstr "Đang mở"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_form
+msgid "Open the video"
+msgstr "Mở video"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__phone
+msgid "Phone"
+msgstr "Điện thoại"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop_proof__kind__photo
+msgid "Photo"
+msgstr "Ảnh"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_search
+msgid "Photos"
+msgstr "Ảnh"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Photos and videos the driver takes when delivering a stop. Not required by default: ask for one here, or on a single stop. Videos are large: the reverse proxy in front of Odoo must accept uploads of at least the video size below (nginx: client_max_body_size)."
+msgstr "Ảnh và video tài xế chụp khi giao hàng. Mặc định không bắt buộc: có thể yêu cầu ở đây hoặc riêng từng điểm giao. Video nặng: reverse proxy phía trước Odoo phải cho phép tải lên ít nhất bằng dung lượng video bên dưới (nginx: client_max_body_size)."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_max_photos
+msgid "Photos per stop, at most"
+msgstr "Số ảnh mỗi điểm giao, tối đa"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__name
+msgid "Place"
+msgstr "Điểm giao"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.actions.act_window,help:mobile_delivery_tracking.mobile_trip_action
+msgid "Plan a trip for a driver"
+msgstr "Lên chuyến cho tài xế"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip__state__draft
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "Planned"
+msgstr "Chưa chạy"
+
+#. module: mobile_delivery_tracking
+#: model:res.groups,comment:mobile_delivery_tracking.group_dispatcher
+msgid "Plans the trips of every driver and follows them on the live map."
+msgstr "Lên chuyến cho mọi tài xế và theo dõi trên bản đồ trực tiếp."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__interval
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_interval
+msgid "Position every (seconds)"
+msgstr "Ghi vị trí mỗi (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_min_interval
+msgid "Position every, at least (seconds)"
+msgstr "Ghi vị trí mỗi, tối thiểu (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_max_interval
+msgid "Position every, at most (seconds)"
+msgstr "Ghi vị trí mỗi, tối đa (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__point_count
+msgid "Positions"
+msgstr "Số vị trí"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__profile__precise
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_config_settings__mobile_tracking_profile__precise
+msgid "Precise"
+msgstr "Chính xác"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_precise_distance
+msgid "Precise: or every (metres)"
+msgstr "Chính xác: hoặc mỗi (mét)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_precise_interval
+msgid "Precise: position every (seconds)"
+msgstr "Chính xác: ghi vị trí mỗi (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_precise_upload_interval
+msgid "Precise: send every (seconds)"
+msgstr "Chính xác: gửi mỗi (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__profile
+msgid "Profile"
+msgstr "Hồ sơ"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Profile: Balanced"
+msgstr "Hồ sơ: Cân bằng"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Profile: Battery saver"
+msgstr "Hồ sơ: Tiết kiệm pin"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Profile: Precise"
+msgstr "Hồ sơ: Chính xác"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Profiles"
+msgstr "Hồ sơ tần suất"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__proof_count
+msgid "Proof Count"
+msgstr "Số bằng chứng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_company__mobile_proof_requirement
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_requirement
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Proof of delivery"
+msgstr "Bằng chứng giao hàng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__proof_rule
+msgid "Proof required"
+msgstr "Bằng chứng bắt buộc"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Proofs"
+msgstr "Bằng chứng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.actions.act_window,name:mobile_delivery_tracking.mobile_trip_stop_proof_action
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__proof_ids
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__proof_ids
+#: model:ir.ui.menu,name:mobile_delivery_tracking.menu_proofs
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Proofs of delivery"
+msgstr "Bằng chứng giao hàng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__recorded_at
+msgid "Recorded At"
+msgstr "Ghi lúc"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Recorded at whichever comes first: the time or the distance."
+msgstr "Ghi khi đến trước một trong hai: thời gian hoặc khoảng cách."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_reminder
+msgid "Remind drivers on the road to share"
+msgstr "Nhắc tài xế đang chạy bật chia sẻ"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Retention"
+msgstr "Thời gian lưu"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Say why it could not be delivered."
+msgstr "Hãy ghi lý do không giao được."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Send a client_id: it makes a second try harmless."
+msgstr "Hãy gửi client_id: gửi lại lần hai sẽ không gây hại."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Send at most %s positions at a time."
+msgstr "Mỗi lần gửi tối đa %s vị trí."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__upload_interval
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_upload_interval
+msgid "Send every (seconds)"
+msgstr "Gửi mỗi (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_min_upload_interval
+msgid "Send every, at least (seconds)"
+msgstr "Gửi mỗi, tối thiểu (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_max_upload_interval
+msgid "Send every, at most (seconds)"
+msgstr "Gửi mỗi, tối đa (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__sequence
+msgid "Sequence"
+msgstr "Thứ tự"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Share my location\n\nWhen you switch sharing on during a trip, this app sends the position of your phone (where it is, how precise it is, how fast it moves) to your company's Odoo, as often as the profile you choose says. It stops when you switch it off, when the trip ends, when you sign out, or after %(hours)s hours.\n\nThe dispatchers of your company see it on the live map to follow the deliveries. Detailed positions are kept %(days)s days, then reduced to a rough track.\n\nNothing is sent when sharing is off or when you have no trip on the road. You can switch it off at any time on the trip screen."
+msgstr "Chia sẻ vị trí của tôi\n\nKhi bạn bật chia sẻ trong lúc đang chạy chuyến, ứng dụng sẽ gửi vị trí điện thoại của bạn (đang ở đâu, độ chính xác, tốc độ di chuyển) về Odoo của công ty, theo tần suất của hồ sơ bạn chọn. Việc gửi dừng khi bạn tắt, khi chuyến kết thúc, khi bạn đăng xuất hoặc sau %(hours)s giờ.\n\nĐiều phối viên của công ty xem được vị trí này trên bản đồ trực tiếp để theo dõi việc giao hàng. Vị trí chi tiết được giữ %(days)s ngày, sau đó rút gọn thành vệt đường sơ lược.\n\nKhông có gì được gửi khi chia sẻ đang tắt hoặc khi bạn không có chuyến nào đang chạy. Bạn có thể tắt bất cứ lúc nào ở màn hình chuyến."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__sharing
+msgid "Sharing"
+msgstr "Chia sẻ"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "Sharing location"
+msgstr "Đang chia sẻ vị trí"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_consent_text
+msgid "Shown to the driver before the first sharing. Empty: the standard text. Changing it asks every driver again."
+msgstr "Hiện cho tài xế trước lần chia sẻ đầu tiên. Để trống: dùng văn bản chuẩn. Đổi nội dung sẽ hỏi lại mọi tài xế."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Shown to the driver before the first sharing. Leave empty for the standard text. Changing it asks every driver again."
+msgstr "Hiện cho tài xế trước lần chia sẻ đầu tiên. Để trống: dùng văn bản chuẩn. Đổi nội dung sẽ hỏi lại mọi tài xế."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Shown to the driver in the app"
+msgstr "Hiện cho tài xế trên app"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__file_size
+msgid "Size (bytes)"
+msgstr "Dung lượng (byte)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__speed
+msgid "Speed"
+msgstr "Tốc độ"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Standard text"
+msgstr "Văn bản chuẩn"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "Start"
+msgstr "Bắt đầu"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Start the trip first."
+msgstr "Hãy bắt đầu chuyến trước."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__started_at
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__started_at
+msgid "Started At"
+msgstr "Bắt đầu lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__state
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__state
+msgid "State"
+msgstr "Trạng thái"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__stop_id
+msgid "Stop"
+msgstr "Điểm giao"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__stop_count
+msgid "Stop Count"
+msgstr "Số điểm giao"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__stop_done_count
+msgid "Stop Done Count"
+msgstr "Số điểm đã xử lý"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_max_hours
+msgid "Stop sharing after (hours)"
+msgstr "Tự dừng chia sẻ sau (giờ)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__stop_ids
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_tree
+msgid "Stops"
+msgstr "Điểm giao"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_config_settings__mobile_tracking_policy__off
+msgid "Switched off"
+msgstr "Tắt hẳn"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__taken_at
+msgid "Taken At"
+msgstr "Chụp lúc"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__user_id
+msgid "Taken by"
+msgstr "Người chụp"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__res_config_settings__mobile_tracking_policy__optional
+msgid "The driver decides"
+msgstr "Tài xế tự quyết định"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip__sharing
+msgid "The driver is sharing the position of this trip right now."
+msgstr "Tài xế đang chia sẻ vị trí của chuyến này."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__logout
+msgid "The driver signed out"
+msgstr "Tài xế đã đăng xuất"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__manual
+msgid "The driver switched it off"
+msgstr "Tài xế đã tắt"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "The driver switches sharing on in the app, during a trip; the server keeps positions only while a sharing session is open. It never starts by itself."
+msgstr "Tài xế tự bật chia sẻ trong app khi đang chạy chuyến; máy chủ chỉ lưu vị trí khi có phiên chia sẻ đang mở. Không bao giờ tự bắt đầu."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "The file is a %(real)s, not a %(asked)s."
+msgstr "Tệp này là %(real)s, không phải %(asked)s."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "The photo is too big: at most %s MB."
+msgstr "Ảnh quá lớn: tối đa %s MB."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_res_config_settings__mobile_proof_max_video_mb
+msgid "The reverse proxy in front of Odoo must accept uploads at least this big (nginx: client_max_body_size)."
+msgstr "Reverse proxy phía trước Odoo phải cho phép tải lên ít nhất bằng dung lượng này (nginx: client_max_body_size)."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "The text changed: read it again."
+msgstr "Nội dung đã thay đổi: hãy đọc lại."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__trip_finished
+msgid "The trip ended"
+msgstr "Chuyến đã kết thúc"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "The video is too big: at most %s MB."
+msgstr "Video quá lớn: tối đa %s MB."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "The video is too long: at most %s seconds."
+msgstr "Video quá dài: tối đa %s giây."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "This file is not a photo (JPEG, PNG, WebP) or a video (MP4, MOV)."
+msgstr "Tệp này không phải ảnh (JPEG, PNG, WebP) hay video (MP4, MOV)."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "This stop already has the photos it can take."
+msgstr "Điểm giao này đã đủ số ảnh cho phép."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "This stop already has the videos it can take."
+msgstr "Điểm giao này đã đủ số video cho phép."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "This stop is not on the trip."
+msgstr "Điểm giao này không thuộc chuyến."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "This trip is not yours."
+msgstr "Đây không phải chuyến của bạn."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_share__end_reason__max_hours
+msgid "Time limit reached"
+msgstr "Hết thời gian tối đa"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop__state__pending
+msgid "To do"
+msgstr "Chưa giao"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_search
+msgid "Today"
+msgstr "Hôm nay"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_tree
+msgid "Total"
+msgstr "Tổng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_trip
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_point__trip_id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__trip_id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop__trip_id
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_stop_proof__trip_id
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_search
+msgid "Trip"
+msgstr "Chuyến"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip.py:0
+msgid "Trip %s is not planned anymore."
+msgstr "Chuyến %s không còn ở trạng thái chưa chạy."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_trip_point
+msgid "Trip Position"
+msgstr "Vị trí của chuyến"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_mobile_trip_stop
+msgid "Trip Stop"
+msgstr "Điểm giao của chuyến"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_api.py:0
+#: model:ir.actions.act_window,name:mobile_delivery_tracking.mobile_trip_action
+#: model:ir.ui.menu,name:mobile_delivery_tracking.menu_tracking_root
+#: model:ir.ui.menu,name:mobile_delivery_tracking.menu_trips
+msgid "Trips"
+msgstr "Chuyến đi"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_search
+msgid "Type"
+msgstr "Loại"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip_service.py:0
+msgid "Unknown stop state: %s"
+msgstr "Trạng thái điểm giao không hợp lệ: %s"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model,name:mobile_delivery_tracking.model_res_users
+msgid "User"
+msgstr "Người dùng"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip__vehicle
+msgid "Vehicle"
+msgstr "Xe"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_share__consent_version
+msgid "Version of the consent text the driver accepted before sharing."
+msgstr "Phiên bản văn bản đồng ý mà tài xế đã chấp nhận trước khi chia sẻ."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields.selection,name:mobile_delivery_tracking.selection__mobile_trip_stop_proof__kind__video
+msgid "Video"
+msgstr "Video"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_max_video_seconds
+msgid "Video length, at most (seconds)"
+msgstr "Độ dài video, tối đa (giây)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_max_video_mb
+msgid "Video size, at most (MB)"
+msgstr "Dung lượng video, tối đa (MB)"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_search
+msgid "Videos"
+msgstr "Video"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_stop_proof__duration
+msgid "Videos only."
+msgstr "Chỉ áp dụng cho video."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_proof_max_videos
+msgid "Videos per stop, at most"
+msgstr "Số video mỗi điểm giao, tối đa"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_proof_view_list
+msgid "View"
+msgstr "Xem"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_res_company__mobile_proof_requirement
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_res_config_settings__mobile_proof_requirement
+msgid "What drivers must add before marking a stop delivered. Each stop can ask for something else."
+msgstr "Tài xế phải thêm gì trước khi đánh dấu đã giao. Mỗi điểm giao có thể yêu cầu khác."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_stop__proof_rule
+msgid "What the driver must add before marking this stop delivered. \"Company setting\": Settings > Mobile."
+msgstr "Tài xế phải thêm gì trước khi đánh dấu điểm này đã giao. \"Theo cài đặt của công ty\": Settings > Mobile."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_stop__note
+msgid "What the driver noted: who received, why it failed..."
+msgstr "Tài xế ghi lại: ai nhận hàng, vì sao không giao được..."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Whatever the profiles say, the values sent to the phones stay inside these limits."
+msgstr "Dù hồ sơ ghi gì, giá trị gửi xuống điện thoại luôn nằm trong các giới hạn này."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "When the map must follow the vehicle closely."
+msgstr "Khi bản đồ cần bám sát xe."
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_stop_proof__latitude
+msgid "Where it was taken, when the phone knew (optional)."
+msgstr "Nơi chụp, khi điện thoại biết (không bắt buộc)."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_stop_view_search
+msgid "Without proof"
+msgstr "Thiếu bằng chứng"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.mobile_trip_view_form
+msgid "km"
+msgstr "km"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_mobile_trip_point__speed
+msgid "km/h"
+msgstr "km/h"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_mobile_trip_share__distance
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_distance
+msgid "or every (metres)"
+msgstr "hoặc mỗi (mét)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,field_description:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_arrive_radius
+msgid "Arrived when within (metres)"
+msgstr "Đã đến khi trong vòng (mét)"
+
+#. module: mobile_delivery_tracking
+#: model:ir.model.fields,help:mobile_delivery_tracking.field_res_config_settings__mobile_tracking_arrive_radius
+msgid "A stop \"to do\" becomes \"arrived\" when the vehicle, standing almost still, is this close to it. 0: never."
+msgstr "Điểm giao \"chưa giao\" tự chuyển thành \"đã đến\" khi xe, đang đứng gần như yên, ở trong khoảng cách này. 0: không bao giờ."
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "Arrival"
+msgstr "Đến điểm giao"
+
+#. module: mobile_delivery_tracking
+#: model_terms:ir.ui.view,arch_db:mobile_delivery_tracking.res_config_settings_view_form
+msgid "While a driver shares the position, a stop still to do becomes arrived when the vehicle is almost standing still within this distance of it. The driver can still mark it by hand."
+msgstr "Khi tài xế đang chia sẻ vị trí, điểm giao chưa giao tự chuyển thành đã đến khi xe gần như đứng yên trong khoảng cách này. Tài xế vẫn bấm tay được."
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_dashboard.py:0
+#, python-format
+msgid "Trips on the road"
+msgstr "Chuyến đang chạy"

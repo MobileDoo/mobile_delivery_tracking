@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <menuitem id="menu_tracking_root" name="Trips" sequence="45" web_icon="mobile_delivery_tracking,static/description/icon.png"
+              groups="mobile_delivery_tracking.group_driver"/>
+    <menuitem id="menu_trips" name="Trips" parent="menu_tracking_root" action="mobile_trip_action" sequence="1"/>
+    <menuitem id="menu_live_map" name="Live Map" parent="menu_tracking_root" action="mobile_trip_map_action" sequence="2"
+              groups="mobile_delivery_tracking.group_dispatcher"/>
+</odoo>

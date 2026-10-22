@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.mobile_delivery_tracking</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="mobile_connector.res_config_settings_view_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//app[@name='mobile_connector']" position="inside">
+                <block title="Delivery Tracking" name="mobile_tracking_settings">
+                    <setting string="Location sharing"
+                             help="The driver switches sharing on in the app, during a trip; the server keeps positions only while a sharing session is open. It never starts by itself.">
+                        <div class="content-group">
+                            <div class="row mt8">
+                                <label for="mobile_tracking_policy" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_policy"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_reminder" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_reminder"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_max_hours" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_max_hours"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Profiles"
+                             help="How the phone records while sharing. More often = a more precise track and more battery. GPS is off while the vehicle stands still.">
+                        <div class="content-group">
+                            <div class="row">
+                                <label for="mobile_tracking_profile" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_profile"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_profile_choice" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_profile_choice"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Profile: Balanced" help="Recorded at whichever comes first: the time or the distance.">
+                        <div class="content-group">
+                            <div class="row">
+                                <label for="mobile_tracking_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_interval"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_distance" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_distance"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_upload_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_upload_interval"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Profile: Battery saver" help="For long shifts or a weak phone.">
+                        <div class="content-group">
+                            <div class="row">
+                                <label for="mobile_tracking_eco_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_eco_interval"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_eco_distance" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_eco_distance"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_eco_upload_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_eco_upload_interval"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Profile: Precise" help="When the map must follow the vehicle closely.">
+                        <div class="content-group">
+                            <div class="row">
+                                <label for="mobile_tracking_precise_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_precise_interval"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_precise_distance" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_precise_distance"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_precise_upload_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_precise_upload_interval"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Arrival"
+                             help="While a driver shares the position, a stop still to do becomes arrived when the vehicle is almost standing still within this distance of it. The driver can still mark it by hand.">
+                        <div class="content-group">
+                            <div class="row mt8">
+                                <label for="mobile_tracking_arrive_radius" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_arrive_radius"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Limits"
+                             help="Whatever the profiles say, the values sent to the phones stay inside these limits.">
+                        <div class="content-group">
+                            <div class="row">
+                                <label for="mobile_tracking_min_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_min_interval"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_max_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_max_interval"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_min_distance" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_min_distance"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_max_distance" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_max_distance"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_min_upload_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_min_upload_interval"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_tracking_max_upload_interval" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_max_upload_interval"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Consent text"
+                             help="Shown to the driver before the first sharing. Leave empty for the standard text. Changing it asks every driver again.">
+                        <div class="content-group">
+                            <div class="mt8">
+                                <field name="mobile_tracking_consent_text" widget="text" placeholder="Standard text"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Proof of delivery"
+                             help="Photos and videos the driver takes when delivering a stop. Not required by default: ask for one here, or on a single stop. Videos are large: the reverse proxy in front of Odoo must accept uploads of at least the video size below (nginx: client_max_body_size).">
+                        <div class="content-group">
+                            <div class="row mt8">
+                                <label for="mobile_proof_requirement" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_requirement"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_proof_max_photos" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_max_photos"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_proof_max_videos" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_max_videos"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_proof_max_video_seconds" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_max_video_seconds"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_proof_max_video_mb" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_max_video_mb"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_proof_photo_retention_days" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_photo_retention_days"/>
+                            </div>
+                            <div class="row">
+                                <label for="mobile_proof_video_retention_days" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_proof_video_retention_days"/>
+                            </div>
+                        </div>
+                    </setting>
+                    <setting string="Retention"
+                             help="After this, the track of a finished trip keeps about 300 points (enough to draw the road taken). Personal data: keep only what you need.">
+                        <div class="content-group">
+                            <div class="row mt8">
+                                <label for="mobile_tracking_retention_days" class="col-lg-5 o_light_label"/>
+                                <field name="mobile_tracking_retention_days"/>
+                            </div>
+                        </div>
+                    </setting>
+                </block>
+            </xpath>
+        </field>
+    </record>
+</odoo>

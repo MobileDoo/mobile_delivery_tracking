@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Profile "balanced" (the keys of the first version): one position every 30 s or 50 m, a batch every 2 minutes. Track details kept 90 days. -->
+    <record id="config_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.interval</field>
+        <field name="value">30</field>
+    </record>
+    <record id="config_distance" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.distance</field>
+        <field name="value">50</field>
+    </record>
+    <record id="config_upload_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.upload_interval</field>
+        <field name="value">120</field>
+    </record>
+    <record id="config_retention_days" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.retention_days</field>
+        <field name="value">90</field>
+    </record>
+    <record id="config_policy" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.policy</field>
+        <field name="value">optional</field>
+    </record>
+    <record id="config_reminder" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.reminder</field>
+        <field name="value">True</field>
+    </record>
+    <record id="config_max_hours" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_hours</field>
+        <field name="value">14</field>
+    </record>
+    <record id="config_profile" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.profile</field>
+        <field name="value">balanced</field>
+    </record>
+    <record id="config_profile_choice" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.profile_choice</field>
+        <field name="value">True</field>
+    </record>
+    <record id="config_eco_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.eco_interval</field>
+        <field name="value">120</field>
+    </record>
+    <record id="config_eco_distance" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.eco_distance</field>
+        <field name="value">200</field>
+    </record>
+    <record id="config_eco_upload_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.eco_upload_interval</field>
+        <field name="value">300</field>
+    </record>
+    <record id="config_precise_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.precise_interval</field>
+        <field name="value">10</field>
+    </record>
+    <record id="config_precise_distance" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.precise_distance</field>
+        <field name="value">20</field>
+    </record>
+    <record id="config_precise_upload_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.precise_upload_interval</field>
+        <field name="value">60</field>
+    </record>
+    <record id="config_min_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.min_interval</field>
+        <field name="value">5</field>
+    </record>
+    <record id="config_max_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_interval</field>
+        <field name="value">600</field>
+    </record>
+    <record id="config_min_distance" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.min_distance</field>
+        <field name="value">5</field>
+    </record>
+    <record id="config_max_distance" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_distance</field>
+        <field name="value">1000</field>
+    </record>
+    <record id="config_min_upload_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.min_upload_interval</field>
+        <field name="value">30</field>
+    </record>
+    <record id="config_max_upload_interval" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_upload_interval</field>
+        <field name="value">900</field>
+    </record>
+    <record id="config_consent_version" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.consent_version</field>
+        <field name="value">1</field>
+    </record>
+    <record id="config_max_photos" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_photos</field>
+        <field name="value">5</field>
+    </record>
+    <record id="config_max_videos" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_videos</field>
+        <field name="value">2</field>
+    </record>
+    <record id="config_max_video_seconds" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_video_seconds</field>
+        <field name="value">30</field>
+    </record>
+    <record id="config_max_video_mb" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.max_video_mb</field>
+        <field name="value">50</field>
+    </record>
+    <record id="config_photo_retention_days" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.photo_retention_days</field>
+        <field name="value">365</field>
+    </record>
+    <record id="config_video_retention_days" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.video_retention_days</field>
+        <field name="value">90</field>
+    </record>
+    <record id="config_arrive_radius" model="ir.config_parameter">
+        <field name="key">mobile_delivery_tracking.arrive_radius</field>
+        <field name="value">100</field>
+    </record>
+</odoo>

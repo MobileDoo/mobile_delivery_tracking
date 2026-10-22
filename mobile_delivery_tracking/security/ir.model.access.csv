@@ -1,0 +1,11 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_trip_driver,mobile.trip driver,model_mobile_trip,group_driver,1,1,0,0
+access_trip_dispatcher,mobile.trip dispatcher,model_mobile_trip,group_dispatcher,1,1,1,1
+access_stop_driver,mobile.trip.stop driver,model_mobile_trip_stop,group_driver,1,1,0,0
+access_stop_dispatcher,mobile.trip.stop dispatcher,model_mobile_trip_stop,group_dispatcher,1,1,1,1
+access_point_driver,mobile.trip.point driver,model_mobile_trip_point,group_driver,1,0,0,0
+access_point_dispatcher,mobile.trip.point dispatcher,model_mobile_trip_point,group_dispatcher,1,0,0,1
+access_share_driver,mobile.trip.share driver,model_mobile_trip_share,group_driver,1,0,0,0
+access_share_dispatcher,mobile.trip.share dispatcher,model_mobile_trip_share,group_dispatcher,1,0,0,1
+access_proof_driver,mobile.trip.stop.proof driver,model_mobile_trip_stop_proof,group_driver,1,0,0,0
+access_proof_dispatcher,mobile.trip.stop.proof dispatcher,model_mobile_trip_stop_proof,group_dispatcher,1,0,0,1
