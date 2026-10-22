@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="mobile_trip_view_tree" model="ir.ui.view">
+        <field name="name">mobile.trip.tree</field>
+        <field name="model">mobile.trip</field>
+        <field name="arch" type="xml">
+            <list decoration-info="state == 'running'" decoration-muted="state == 'cancel'">
+                <field name="name"/>
+                <field name="date"/>
+                <field name="driver_id" widget="many2one_avatar_user"/>
+                <field name="vehicle" optional="show"/>
+                <field name="stop_done_count" string="Delivered"/>
+                <field name="stop_count" string="Stops"/>
+                <field name="distance_km" sum="Total"/>
+                <field name="last_point_at" optional="show"/>
+                <field name="sharing" optional="show"/>
+                <field name="company_id" groups="base.group_multi_company" optional="hide"/>
+                <field name="state" widget="badge" decoration-info="state == 'running'" decoration-success="state == 'done'"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="mobile_trip_view_form" model="ir.ui.view">
+        <field name="name">mobile.trip.form</field>
+        <field name="model">mobile.trip</field>
+        <field name="arch" type="xml">
+            <form>
+                <header>
+                    <button name="action_start" type="object" string="Start" class="btn-primary" invisible="state != 'draft'"/>
+                    <button name="action_finish" type="object" string="Finish" class="btn-primary" invisible="state != 'running'"/>
+                    <button name="action_cancel" type="object" string="Cancel" invisible="state not in ('draft', 'running')"/>
+                    <button name="action_reset" type="object" string="Back to planned" invisible="state != 'cancel'"
+                            groups="mobile_delivery_tracking.group_dispatcher"/>
+                    <field name="state" widget="statusbar" statusbar_visible="draft,running,done"/>
+                </header>
+                <sheet>
+                    <div class="oe_button_box" name="button_box">
+                        <button name="action_open_map" type="object" class="oe_stat_button" icon="fa-map-marker"
+                                invisible="point_count == 0">
+                            <div class="o_stat_info">
+                                <span class="o_stat_value"><field name="distance_km" nolabel="1"/> km</span>
+                                <span class="o_stat_text">Map</span>
+                            </div>
+                        </button>
+                    </div>
+                    <div class="oe_title"><h1><field name="name"/></h1></div>
+                    <group>
+                        <group>
+                            <field name="driver_id" widget="many2one_avatar_user" readonly="state != 'draft'"/>
+                            <field name="vehicle"/>
+                            <field name="date" readonly="state != 'draft'"/>
+                            <field name="company_id" groups="base.group_multi_company"/>
+                        </group>
+                        <group>
+                            <field name="started_at"/>
+                            <field name="ended_at"/>
+                            <field name="last_point_at"/>
+                            <field name="point_count"/>
+                            <field name="sharing"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Stops" name="stops">
+                            <field name="stop_ids">
+                                <list editable="bottom" decoration-success="state == 'done'" decoration-danger="state == 'failed'">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="partner_id"/>
+                                    <field name="name"/>
+                                    <field name="address" optional="show"/>
+                                    <field name="phone" optional="show"/>
+                                    <field name="latitude" optional="hide"/>
+                                    <field name="longitude" optional="hide"/>
+                                    <field name="state" widget="badge" decoration-success="state == 'done'"
+                                           decoration-danger="state == 'failed'" decoration-info="state == 'arrived'"/>
+                                    <field name="proof_rule" optional="hide"/>
+                                    <field name="proof_count" string="Proofs" optional="show"/>
+                                    <field name="done_at" optional="show"/>
+                                    <field name="note" optional="show"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Location sharing" name="sharing">
+                            <field name="share_ids" readonly="1">
+                                <list>
+                                    <field name="user_id"/>
+                                    <field name="started_at"/>
+                                    <field name="ended_at"/>
+                                    <field name="end_reason"/>
+                                    <field name="profile"/>
+                                    <field name="interval" optional="hide"/>
+                                    <field name="distance" optional="hide"/>
+                                    <field name="upload_interval" optional="hide"/>
+                                    <field name="consent_version" optional="hide"/>
+                                </list>
+                            </field>
+                        </page>
+                        <page string="Proofs of delivery" name="proofs">
+                            <field name="proof_ids" readonly="1" context="{'create': False}"/>
+                        </page>
+                        <page string="Notes" name="notes">
+                            <field name="note" placeholder="Shown to the driver in the app"/>
+                        </page>
+                    </notebook>
+                </sheet>
+                <div class="oe_chatter">
+                    <field name="message_follower_ids"/>
+                    <field name="message_ids"/>
+                </div>
+            </form>
+        </field>
+    </record>
+
+    <record id="mobile_trip_view_search" model="ir.ui.view">
+        <field name="name">mobile.trip.search</field>
+        <field name="model">mobile.trip</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="driver_id"/>
+                <field name="vehicle"/>
+                <filter name="running" string="On the road" domain="[('state', '=', 'running')]"/>
+                <filter name="planned" string="Planned" domain="[('state', '=', 'draft')]"/>
+                <filter name="sharing" string="Sharing location" domain="[('sharing', '=', True)]"/>
+                <filter name="not_sharing" string="On the road, not sharing" domain="[('state', '=', 'running'), ('sharing', '=', False)]"/>
+                <separator/>
+                <filter name="today" string="Today" domain="[('date', '=', context_today().strftime('%Y-%m-%d'))]"/>
+                <filter name="date" string="Date" date="date"/>
+                <group expand="0" string="Group By">
+                    <filter name="by_driver" string="Driver" context="{'group_by': 'driver_id'}"/>
+                    <filter name="by_state" string="Status" context="{'group_by': 'state'}"/>
+                    <filter name="by_date" string="Date" context="{'group_by': 'date'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="mobile_trip_action" model="ir.actions.act_window">
+        <field name="name">Trips</field>
+        <field name="res_model">mobile.trip</field>
+        <field name="view_mode">list,form</field>
+        <field name="context">{'search_default_today': 1}</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">Plan a trip for a driver</p>
+            <p>Add the places to deliver to. The driver starts the trip in the MobileDoo app; its position is sent
+               while the trip runs and shows on the live map.</p>
+        </field>
+    </record>
+
+    <record id="mobile_trip_map_action" model="ir.actions.act_url">
+        <field name="name">Live Map</field>
+        <field name="url">/mobile/tracking/map</field>
+        <field name="target">new</field>
+    </record>
+
+    <template id="tracking_map" name="Live map of trips">
+        <t t-call="web.layout">
+            <t t-set="title">Live map</t>
+            <t t-set="head">
+                <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+                <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"/>
+                <style>
+                    html, body { height: 100%; margin: 0; font-family: system-ui, sans-serif; }
+                    #map { position: absolute; inset: 0; }
+                    .o_track_info { position: absolute; z-index: 1000; top: 10px; right: 10px; background: #fff;
+                        padding: 8px 12px; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.15); font-size: 13px; }
+                </style>
+            </t>
+            <div id="map"/>
+            <div class="o_track_info" id="info">…</div>
+            <script t-att-data-trip="trip_id" id="o_track_script">
+(function () {
+    var trip = Number(document.getElementById('o_track_script').dataset.trip) || 0;
+    var map = L.map('map').setView([16.0, 106.0], 6);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19, attribution: '&amp;copy; OpenStreetMap contributors'
+    }).addTo(map);
+    var layer = L.layerGroup().addTo(map);
+    var fitted = false;
+    function esc(s) { var d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; }
+    function label(t) {
+        return '&lt;b&gt;' + esc(t.name) + '&lt;/b&gt;&lt;br/&gt;' + esc(t.driver) + (t.vehicle ? ' · ' + esc(t.vehicle) : '') +
+            '&lt;br/&gt;' + esc(t.distance) + ' km · ' + esc(t.speed) + ' km/h · ' + esc(t.stops) +
+            (t.sharing ? '' : '&lt;br/&gt;&lt;i&gt;Not sharing: last known position&lt;/i&gt;') +
+            (t.at ? '&lt;br/&gt;' + esc(new Date(t.at.replace(' ', 'T') + 'Z').toLocaleString()) : '');
+    }
+    function load() {
+        fetch('/mobile/tracking/map/data' + (trip ? '?trip=' + trip : ''), { credentials: 'same-origin' })
+            .then(function (r) { return r.json(); })
+            .then(function (data) {
+                layer.clearLayers();
+                var bounds = [];
+                if (data.track &amp;&amp; data.track.length) {
+                    L.polyline(data.track, { color: '#6d28d9', weight: 4 }).addTo(layer);
+                    bounds = bounds.concat(data.track);
+                }
+                (data.stops || []).forEach(function (s) {
+                    var color = s.state === 'done' ? '#16a34a' : s.state === 'failed' ? '#dc2626' : '#f59e0b';
+                    L.circleMarker([s.lat, s.lng], { radius: 7, color: color, fillOpacity: .8 })
+                        .bindTooltip(esc(s.name)).addTo(layer);
+                    bounds.push([s.lat, s.lng]);
+                });
+                var live = 0;
+                data.trips.forEach(function (t) {
+                    if (!t.lat &amp;&amp; !t.lng) { return; }
+                    live += 1;
+                    L.marker([t.lat, t.lng], { opacity: t.sharing || trip ? 1 : 0.45 }).bindPopup(label(t)).addTo(layer);
+                    bounds.push([t.lat, t.lng]);
+                });
+                document.getElementById('info').textContent = trip
+                    ? (data.trips[0] ? data.trips[0].name + ' · ' + data.trips[0].distance + ' km' : '')
+                    : live + ' / ' + data.trips.length + ' on the road · ' +
+                      data.trips.filter(function (t) { return t.sharing; }).length + ' sharing';
+                if (!fitted &amp;&amp; bounds.length) { map.fitBounds(bounds, { padding: [40, 40], maxZoom: 16 }); fitted = true; }
+            });
+    }
+    load();
+    setInterval(load, 20000);
+})();
+            </script>
+        </t>
+    </template>
+</odoo>
