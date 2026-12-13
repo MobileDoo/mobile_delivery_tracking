@@ -36,6 +36,12 @@ class MobileApi(models.AbstractModel):
         ]
 
     @api.model
+    def _mobile_home_shortcuts(self):
+        return super()._mobile_home_shortcuts() + [
+            {'key': 'trips', 'label': _('My trips'), 'feature': 'trips', 'capability': 'drive'},
+        ]
+
+    @api.model
     def _mobile_home_tabs(self):
         return super()._mobile_home_tabs() + [
             {'key': 'trips', 'label': _('Trips'), 'feature': 'trips', 'capability': 'drive', 'sequence': 25},

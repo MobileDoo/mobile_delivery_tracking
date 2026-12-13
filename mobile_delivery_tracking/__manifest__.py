@@ -15,6 +15,8 @@ the app and the server run none of this code.
     'category': 'Inventory/Delivery',
     'author': 'MobileDoo',
     'license': 'LGPL-3',
+    'website': 'https://mobiledoo.pages.dev/',
+    'images': ['static/description/banner.png'],
     'depends': ['mobile_connector'],
     'data': [
         'security/security.xml',
