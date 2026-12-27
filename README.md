@@ -1,6 +1,6 @@
 # Mobile Delivery Tracking
 
-![Odoo 18.0](https://img.shields.io/badge/Odoo-18.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 18.0.2.1.0](https://img.shields.io/badge/version-18.0.2.1.0-informational)
+![Odoo 18.0](https://img.shields.io/badge/Odoo-18.0-714B67) ![License LGPL-3](https://img.shields.io/badge/license-LGPL--3-blue) ![Version 18.0.2.1.1](https://img.shields.io/badge/version-18.0.2.1.1-informational)
 
 > Trips of drivers with the MobileDoo app: GPS track sent in batches, delivery stops, live map.
 
