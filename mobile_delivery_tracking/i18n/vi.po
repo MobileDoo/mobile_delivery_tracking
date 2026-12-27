@@ -1268,3 +1268,9 @@ msgstr "Khi tài xế đang chia sẻ vị trí, điểm giao chưa giao tự ch
 #, python-format
 msgid "Trips on the road"
 msgstr "Chuyến đang chạy"
+
+#. module: mobile_delivery_tracking
+#. odoo-python
+#: code:addons/mobile_delivery_tracking/models/mobile_trip.py:0
+msgid "Only a dispatcher can change this on a trip: %s."
+msgstr "Chỉ điều phối viên mới được sửa các mục này của chuyến: %s."

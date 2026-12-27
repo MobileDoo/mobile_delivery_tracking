@@ -8,6 +8,7 @@ from odoo.tools.binary import BinaryBytes
 
 from odoo.addons.mobile_connector.controllers.utils import MobileApiError
 
+from .mobile_trip import write_checked
 from .mobile_trip_point import haversine_km
 from .mobile_trip_proof import PROOF_RULES, sniff
 from .mobile_trip_share import PHONE_REASONS
@@ -270,7 +271,7 @@ class MobileTripService(models.AbstractModel):
             vals.update(arrived_at=False, done_at=False)
         if note is not None:
             vals['note'] = note
-        stop.write(vals)
+        write_checked(stop, vals)  # state and times: the module writes them, not the driver
         return self._trip_data(trip)
 
     @api.model

@@ -1,5 +1,31 @@
 from odoo import _, api, fields, models
-from odoo.exceptions import UserError
+from odoo.exceptions import AccessError, UserError
+
+DISPATCHER = 'mobile_delivery_tracking.group_dispatcher'
+# The record of a trip (who drove, when, how far): written by the module (start, finish, the positions, the stops
+# marked in the app), never by a driver directly, through the web or the API; a company may pay by these hours and
+# kilometres. Dispatchers plan the trips and keep every right.
+TRIP_LOCKED = {'name', 'driver_id', 'company_id', 'date', 'state', 'started_at', 'ended_at', 'last_latitude',
+               'last_longitude', 'last_point_at', 'last_speed', 'distance_km', 'point_count'}
+STOP_LOCKED = {'trip_id', 'state', 'arrived_at', 'done_at'}
+
+
+def check_locked(records, vals, locked):
+    """AccessError when a driver (not a dispatcher, not the module in sudo) writes a field of `locked`."""
+    touched = locked.intersection(vals)
+    if touched and not records.env.su and not records.env.user.has_group(DISPATCHER):
+        names = ', '.join(sorted(records._fields[name].string for name in touched))
+        raise AccessError(_('Only a dispatcher can change this on a trip: %s.', names))
+
+
+def write_checked(records, vals):
+    """Write fields the module keeps (see TRIP_LOCKED) on records the user may write: rules first, then sudo."""
+    if hasattr(records, 'check_access'):
+        records.check_access('write')
+    else:  # Odoo 17
+        records.check_access_rights('write')
+        records.check_access_rule('write')
+    records.sudo().write(vals)
 
 
 class MobileTrip(models.Model):
@@ -44,6 +70,10 @@ class MobileTrip(models.Model):
                 vals['name'] = self.env['ir.sequence'].next_by_code('mobile.trip') or _('New')
         return super().create(vals_list)
 
+    def write(self, vals):
+        check_locked(self, vals, TRIP_LOCKED)
+        return super().write(vals)
+
     @api.depends('stop_ids.state')
     def _compute_stop_counts(self):
         for trip in self:
@@ -57,17 +87,17 @@ class MobileTrip(models.Model):
             running = self.search([('driver_id', '=', trip.driver_id.id), ('state', '=', 'running'), ('id', '!=', trip.id)], limit=1)
             if running:
                 raise UserError(_('Finish trip %s first: one trip at a time.', running.name))
-        self.write({'state': 'running', 'started_at': fields.Datetime.now()})
+        write_checked(self, {'state': 'running', 'started_at': fields.Datetime.now()})
 
     def action_finish(self):
         if self.filtered(lambda t: t.state != 'running'):
             raise UserError(_('Only a trip on the road can be finished.'))
-        self.write({'state': 'done', 'ended_at': fields.Datetime.now()})
+        write_checked(self, {'state': 'done', 'ended_at': fields.Datetime.now()})
 
     def action_cancel(self):
         if self.filtered(lambda t: t.state == 'done'):
             raise UserError(_('A finished trip cannot be cancelled.'))
-        self.write({'state': 'cancel', 'ended_at': fields.Datetime.now()})
+        write_checked(self, {'state': 'cancel', 'ended_at': fields.Datetime.now()})
 
     def action_reset(self):
         self.write({'state': 'draft', 'started_at': False, 'ended_at': False})
@@ -100,6 +130,10 @@ class MobileTripStop(models.Model):
     arrived_at = fields.Datetime(readonly=True)
     done_at = fields.Datetime(string='Delivered at', readonly=True)
     note = fields.Text(help='What the driver noted: who received, why it failed...')
+
+    def write(self, vals):
+        check_locked(self, vals, STOP_LOCKED)
+        return super().write(vals)
 
     @api.depends('partner_id')
     def _compute_from_partner(self):
