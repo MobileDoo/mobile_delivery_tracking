@@ -1,6 +1,6 @@
 {
     'name': 'Mobile Delivery Tracking',
-    'version': '17.0.2.1.0',
+    'version': '17.0.2.1.1',
     'summary': 'Trips of drivers with the MobileDoo app: GPS track sent in batches, delivery stops, live map',
     'description': """
 Optional: install it only for companies that track their deliveries. Without it
