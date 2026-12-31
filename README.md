@@ -57,16 +57,22 @@ To upgrade after pulling a newer version: `odoo -d <database> -u mobile_delivery
 
 Step by step, from the modules to the phones: server configuration, rights, home screens per role, push notifications and an acceptance checklist. [Installation guide](https://mobiledoo.pages.dev/install/) ([PDF](https://mobiledoo.pages.dev/install/MobileDoo-00-Installation-Guide.pdf)), also in Vietnamese: [Hướng dẫn cài đặt](https://mobiledoo.pages.dev/install/vi/).
 
+### User guide
+
+How each person uses the app day to day, one chapter per role (employees, managers, salespeople, warehouse, drivers, field service, factory). For `mobile_delivery_tracking`, read chapter **3.6 Delivery drivers**: [User guide](https://mobiledoo.pages.dev/guide/#s3-6) ([PDF](https://mobiledoo.pages.dev/guide/MobileDoo-User-Guide.pdf)), also in Vietnamese: [Hướng dẫn sử dụng](https://mobiledoo.pages.dev/guide/vi/) ([PDF](https://mobiledoo.pages.dev/guide/MobileDoo-Huong-dan-su-dung.pdf)).
+
 ### Video guides
 
-Short videos of the web and the mobile app, with English and Vietnamese subtitles, on the MobileDoo YouTube channel: [youtube.com/@Doo-tnq](https://www.youtube.com/@Doo-tnq).
+Short videos of the web and the mobile app, with English and Vietnamese subtitles, in the YouTube playlist [MobileDoo User guide](https://www.youtube.com/watch?v=KxSjWSjO9VM&list=PLKy9BYKGzR5w).
 
 ## Get the app
 
-![QR code of MobileDoo on the App Store](mobile_delivery_tracking/static/description/app-store-qr.png)
+| Android | iPhone |
+|---|---|
+| ![QR code of MobileDoo on Google Play](mobile_delivery_tracking/static/description/google-play-qr.png) | ![QR code of MobileDoo on the App Store](mobile_delivery_tracking/static/description/app-store-qr.png) |
+| [MobileDoo on Google Play](https://play.google.com/store/apps/details?id=com.mobiledoo&hl=en) | [MobileDoo on the App Store](https://apps.apple.com/app/id6825443302) |
 
-- **iPhone**: [MobileDoo on the App Store](https://apps.apple.com/app/id6825443302) (or scan the code with the iPhone camera).
-- **Android**: coming soon on Google Play (in testing).
+Scan the code with the camera of the phone, or open the link.
 
 Open the app, scan the QR code of *Settings › Mobile* in Odoo (or type the server address) and sign in with your Odoo account.
 
